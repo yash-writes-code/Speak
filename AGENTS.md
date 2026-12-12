@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+Before writing AssemblyAI code, read https://www.assemblyai.com/docs/agent-instructions.md
+and https://www.assemblyai.com/docs/llms.txt. The API has changed — do not rely on
+memorized parameter names.
